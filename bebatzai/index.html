@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Work with Bebatzai</title>
+<meta name="description" content="Street interviews from Karachi. Brands, events and organisations: send us a brief.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#0e0e0e;color:#f2f2f2;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;line-height:1.5;padding:48px 20px 64px}
+.wrap{max-width:520px;margin:0 auto}
+.kicker{color:#f5c542;font-size:13px;font-weight:600;letter-spacing:1px;text-transform:uppercase;margin-bottom:10px}
+h1{font-size:34px;line-height:1.15;letter-spacing:-0.8px;margin-bottom:12px}
+h2{font-size:20px;letter-spacing:-0.3px;margin:44px 0 14px}
+p.lead{color:#a8a8a8;font-size:16px;margin-bottom:24px}
+.btn{display:block;width:100%;text-align:center;padding:16px 20px;border-radius:14px;background:#f5c542;color:#111;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer}
+.btn.ghost{background:#171717;color:#f2f2f2;border:1px solid #2a2a2a;font-weight:600}
+.card{background:#171717;border:1px solid #2a2a2a;border-radius:14px;padding:16px 18px;margin-bottom:10px}
+.card b{display:block;margin-bottom:2px}
+.card span{color:#9a9a9a;font-size:14px}
+.rule{border-left:3px solid #f5c542;padding:4px 0 4px 14px;color:#d8d8d8;margin-bottom:10px}
+ol.how{list-style:none;counter-reset:s}
+ol.how li{counter-increment:s;position:relative;padding:0 0 14px 40px;color:#cfcfcf}
+ol.how li:before{content:counter(s);position:absolute;left:0;top:0;width:26px;height:26px;border-radius:50%;background:#262626;color:#f5c542;font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center}
+#brief{background:#141414;border:1px solid #2a2a2a;border-radius:18px;padding:22px 18px;margin-top:8px}
+.bar{height:4px;background:#262626;border-radius:4px;margin-bottom:18px;overflow:hidden}
+.bar i{display:block;height:100%;background:#f5c542;width:0;transition:width .2s}
+.q{font-size:18px;font-weight:700;margin-bottom:4px}
+.hint{color:#8a8a8a;font-size:14px;margin-bottom:16px}
+.opt{display:block;width:100%;text-align:left;padding:14px 16px;margin-bottom:8px;border-radius:12px;background:#1c1c1c;border:1px solid #2e2e2e;color:#f2f2f2;font-size:15px;cursor:pointer}
+.opt:hover,.opt.on{border-color:#f5c542;background:#221f14}
+label{display:block;font-size:14px;color:#bdbdbd;margin:12px 0 6px}
+input,textarea{width:100%;padding:13px 14px;border-radius:10px;border:1px solid #2e2e2e;background:#1c1c1c;color:#f2f2f2;font-size:16px;font-family:inherit}
+textarea{min-height:84px;resize:vertical}
+.nav{display:flex;gap:10px;margin-top:16px}
+.nav .btn{flex:1}
+.back{background:none;border:0;color:#8a8a8a;font-size:14px;cursor:pointer;margin-top:14px}
+.err{color:#ff8a7a;font-size:14px;margin-top:8px;min-height:20px}
+.sum{background:#1c1c1c;border-radius:12px;padding:14px 16px;font-size:14px;color:#cfcfcf;white-space:pre-wrap;margin-bottom:14px}
+.small{color:#777;font-size:13px;text-align:center;margin-top:12px}
+footer{margin-top:48px;text-align:center;color:#555;font-size:13px}
+footer a{color:#888}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="kicker">Bebatzai · Street interviews from Karachi</div>
+  <h1>Put your brand, event or cause in front of Karachi.</h1>
+  <p class="lead">Real people, real answers, filmed on the street. We work with brands, events and organisations, and the brief takes about a minute.</p>
+  <a class="btn" href="#brief">Send us a brief</a>
+
+  <h2>What we make</h2>
+  <div class="card"><b>Street Talk</b><span>One question to the streets of Karachi, built around your world. Our biggest reach format.</span></div>
+  <div class="card"><b>Story pieces</b><span>A camera-talkie or short story with a real emotional core, with your brand in it.</span></div>
+  <div class="card"><b>Events and venues</b><span>We come to your launch, event or space and capture it the Bebatzai way.</span></div>
+  <div class="card"><b>Causes and campaigns</b><span>Public interest work with organisations, told through the people it affects.</span></div>
+
+  <h2>How your brand fits in</h2>
+  <p class="rule">The people are the story. Your brand supports it and never takes it over. That is why the audience watches to the end, and why it works.</p>
+  <a class="btn ghost" href="https://instagram.com/bebatzai">See the page on Instagram</a>
+
+  <h2>How it works</h2>
+  <ol class="how">
+    <li>Send the brief below. It opens WhatsApp with everything filled in.</li>
+    <li>Our team replies on WhatsApp and sets up a short call.</li>
+    <li>We come back with a concept and a quote made for your goal.</li>
+    <li>We shoot, edit and publish.</li>
+  </ol>
+
+  <h2 id="brief-h">Your brief</h2>
+  <div id="brief"></div>
+  <p class="small">Prefer email? <a href="mailto:sarosh.hebatzai@flushit.com.pk" style="color:#aaa">sarosh.hebatzai@flushit.com.pk</a></p>
+
+  <footer>Bebatzai is made by <a href="/flushit">Flush It Creative Studio</a> · <a href="/">All links</a></footer>
+</div>
+
+<script>
+var PHONE = "923390003853";
+var CODE = "BZ";
+var INTRO = "Hi Bebatzai team, I'd like to work with you.";
+var STEPS = [
+  {id:"who", q:"Who are you?", opts:["A brand or business","An event or venue","An NGO or organisation","Something else"]},
+  {id:"want", q:"What are you looking for?", hint:"Not sure is fine. We'll suggest one.", opts:["Street Talk with my brand","A story piece","Coverage of my event or space","A cause or campaign piece","Not sure, help me pick"]},
+  {id:"goal", q:"What should it do for you?", opts:["Launch something new","Get my name known","Bring people to a place or event","Push a cause or message"]},
+  {id:"when", q:"When do you need it?", opts:["Within 2 weeks","This month","In the next 1 to 3 months","Flexible"]},
+  {id:"you", q:"Last step: who should we talk to?", fields:[
+    {id:"name", label:"Your name", req:true},
+    {id:"org", label:"Brand or organisation", req:true},
+    {id:"ig", label:"Instagram or website (optional)"},
+    {id:"note", label:"Anything else? A date, a product, an idea (optional)", area:true}
+  ]}
+];
+function priority(a){
+  var fast = a.when=="Within 2 weeks" || a.when=="This month";
+  if (fast && a.want!="Not sure, help me pick") return "A";
+  if (a.when=="Flexible" && a.want=="Not sure, help me pick") return "C";
+  return "B";
+}
+</script>
+<script>
+(function(){
+  var box = document.getElementById("brief"), i = 0, a = {};
+  var src = (new URLSearchParams(location.search).get("src") || "direct").slice(0,30);
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+  function bar(){return '<div class="bar"><i style="width:'+Math.round(i/STEPS.length*100)+'%"></i></div>'}
+  function render(){
+    if (i >= STEPS.length) return done();
+    var s = STEPS[i], h = bar() + '<div class="q">'+esc(s.q)+'</div>' + (s.hint?'<div class="hint">'+esc(s.hint)+'</div>':'<div class="hint">Step '+(i+1)+' of '+STEPS.length+'</div>');
+    if (s.opts){
+      s.opts.forEach(function(o,k){ h += '<button class="opt'+(a[s.id]==o?' on':'')+'" data-k="'+k+'">'+esc(o)+'</button>'; });
+    } else {
+      s.fields.forEach(function(f){
+        var v = esc(a[f.id]||"");
+        h += '<label for="f_'+f.id+'">'+esc(f.label)+'</label>' + (f.area?'<textarea id="f_'+f.id+'">'+v+'</textarea>':'<input id="f_'+f.id+'" value="'+v+'">');
+      });
+      h += '<div class="err" id="err"></div><div class="nav"><button class="btn" id="next">Review my brief</button></div>';
+    }
+    if (i > 0) h += '<button class="back" id="back">Back</button>';
+    box.innerHTML = h;
+    box.querySelectorAll(".opt").forEach(function(b){ b.onclick = function(){ a[s.id] = s.opts[+b.dataset.k]; i++; render(); }; });
+    var n = document.getElementById("next");
+    if (n) n.onclick = function(){
+      var ok = true;
+      s.fields.forEach(function(f){ var v = document.getElementById("f_"+f.id).value.trim(); a[f.id] = v; if (f.req && !v) ok = false; });
+      if (!ok){ document.getElementById("err").textContent = "Please add your name and organisation."; return; }
+      i++; render();
+    };
+    var bk = document.getElementById("back"); if (bk) bk.onclick = function(){ i--; render(); };
+  }
+  function message(){
+    var L = [INTRO, ""];
+    STEPS.forEach(function(s){
+      if (s.opts) L.push(s.q.replace("?","") + ": " + a[s.id]);
+      else s.fields.forEach(function(f){ if (a[f.id]) L.push(f.label.replace(" (optional)","") + ": " + a[f.id]); });
+    });
+    L.push("", "Ref: " + CODE + "-" + priority(a) + " · " + src);
+    return L.join("\n");
+  }
+  function done(){
+    var m = message(), url = "https://wa.me/" + PHONE + "?text=" + encodeURIComponent(m);
+    box.innerHTML = '<div class="bar"><i style="width:100%"></i></div><div class="q">Your brief is ready</div><div class="hint">Tap the button to send it to our team on WhatsApp.</div><div class="sum">'+esc(m)+'</div><a class="btn" href="'+url+'" target="_blank" rel="noopener">Send on WhatsApp</a><button class="back" id="back">Edit my answers</button>';
+    document.getElementById("back").onclick = function(){ i = STEPS.length - 1; render(); };
+  }
+  render();
+})();
+</script>
+</body>
+</html>
