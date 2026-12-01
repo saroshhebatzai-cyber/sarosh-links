@@ -82,7 +82,7 @@ var STEPS = [
   {id:"need", q:"What do you need?", hint:"Not sure is fine. That's what the call is for.", opts:["Content every month","One project or campaign","Event coverage","Strategy or consultation","Not sure yet"]},
   {id:"now", q:"Where are you right now?", opts:["Not really on social media yet","Posting, but it isn't working","We have a team, we need more output","Launching something new"]},
   {id:"when", q:"When do you want to start?", opts:["As soon as possible","Within a month","In 1 to 3 months","Just exploring for now"]},
-  {id:"role", q:"Who makes the final decision?", opts:["I do","I'm gathering options for someone else"]},
+  {id:"role", q:"Will you make the final call on this?", opts:["Yes, it's my decision","I'll decide with a partner or team","No, I'm collecting options for someone else"]},
   {id:"budget", q:"Have you set aside a budget for this?", hint:"No numbers needed. We'll talk about that on the call.", opts:["Yes","Not yet"]},
   {id:"you", q:"Last step: who should we talk to?", fields:[
     {id:"name", label:"Your name", req:true},
@@ -93,8 +93,9 @@ var STEPS = [
 ];
 function priority(a){
   var fast = a.when=="As soon as possible" || a.when=="Within a month";
-  if (fast && a.role=="I do" && a.budget=="Yes") return "A";
-  if (a.when=="Just exploring for now" || (a.role!="I do" && a.budget=="Not yet")) return "C";
+  var decider = a.role!="No, I'm collecting options for someone else";
+  if (fast && decider && a.budget=="Yes") return "A";
+  if (a.when=="Just exploring for now" || (!decider && a.budget=="Not yet")) return "C";
   return "B";
 }
 </script>
